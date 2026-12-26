@@ -1,0 +1,15 @@
+{
+  "source_data/Fig1_substitutions.csv": "e4dd0c8bb47237ca97886286b967eba8287a969e6679e94019c98e0255d62a03",
+  "source_data/Fig2_positions.csv": "31483ec1c297a0c14e632cc0a854b4712438499dbc5acdaf017dfa4dbb9939bd",
+  "source_data/Fig3_coverage.csv": "2fa21ac13f7fad7a6884b8020030a194ff697f02a1853b4355239117aeded501",
+  "source_data/Fig3_quartiles.csv": "263d89cd4134d14846197a22815bb00f031f5bbf254a0e2e85bb72e52df04c9c",
+  "source_data/Fig4_correlations.csv": "c75a61fbfce8066b650af3c04919f3f1598de9de75742c42b7fe1920b110739b",
+  "source_data/Fig5_Leu248.csv": "ff1a0f921f47b606c74fe1d63838f079bfea506670c1ca4504d46717ea06738e",
+  "source_data/Fig6_Y253N.csv": "386fa59efeb4ab8c8d9f17738e87fd2e46a41c7bac21866f6001ca40f842835a",
+  "source_data/Fig6_dose_response.csv": "a24b7cc87e53838109feea22c33d7e9f8d08008240da9947c57b68bff9c4bc51",
+  "source_data/Fig6_labels.csv": "cc44f443e8c77b75e824e308373e7cc7e50b490b9042bb2c033e06da1f25981a",
+  "source_data/FigS2_asciminib.csv": "a4bb08e878e90f61aefbcc1b8df53a7ee980f64e9ba21f116543e8d515b36a05",
+  "source_data/FigS3_by_position.csv": "d93eed5bb0fa3afec089cb8b327e6023700eedf0c179732c7ae328ac90adf15a",
+  "source_data/FigS3_repeats.csv": "fbae2f29456f7a858713cbde5eb649066baaa981e27daea2baffe195a0176cc1",
+  "source_data/conditional_bins.csv": "1943aa019044b590160b1c15a288c14986fbb14d1a2825246f1a5b42df11e692"
+}

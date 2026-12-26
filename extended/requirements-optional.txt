@@ -1,0 +1,6 @@
+-r requirements.txt
+biopython==1.87
+openpyxl==3.1.5
+requests==2.32.5
+python-docx==1.2.0
+gemmi==0.7.5
